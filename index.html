@@ -24,10 +24,13 @@
                 <a href="#home">Home</a>
                 <a href="#work">My Work</a>
                 <a href="#skills">Skills</a>
+                <a href="#qualifications">Qualifications</a>
                 <a href="#contact">Contact</a>
             </div>
-            <div class="nav-right">
-                <a href="mailto:lubznotutela17@gmail.com" class="btn-primary">Hire Me</a>
+            <div class="nav-right" style="display: flex; gap: 10px; align-items: center;">
+                <a href="#contact" class="btn-primary outline-btn" style="padding: 0.6rem 1.5rem;">Get In Touch</a>
+                <!-- Pointing directly to your CV file -->
+                <a href="Lubabalo_CV.pdf" target="_blank" class="btn-primary">CV/Resume <i class="fas fa-download" style="margin-left: 5px;"></i></a>
             </div>
         </div>
     </nav>
@@ -145,6 +148,59 @@
                 <p class="card-desc">Designing large, organized software systems that are easy to maintain and grow.</p>
                 <a href="#work" class="text-link">See Projects <i class="fas fa-arrow-right"></i></a>
             </div>
+        </div>
+    </section>
+
+    <!-- Qualifications & Experience Section -->
+    <section id="qualifications" class="section-container">
+        <div class="section-header">
+            <h2>My <span class="text-orange">Qualifications & Experience</span></h2>
+            <p>A strong academic foundation combined with real-world industry experience</p>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+            
+            <!-- Education Card -->
+            <div class="skill-card" style="padding: 2.5rem;">
+                <i class="fas fa-graduation-cap card-icon" style="font-size: 2.2rem; margin-bottom: 1.5rem; color: var(--primary-orange);"></i>
+                <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Education</h3>
+                <p class="card-desc" style="margin-bottom: 1.5rem;">Cape Peninsula University of Technology (CPUT)</p>
+                
+                <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 1rem;">
+                    <li style="border-left: 3px solid var(--primary-orange); padding-left: 10px;">
+                        <strong>Advanced Diploma in ICT</strong><br>
+                        <span style="color: var(--text-light); font-size: 0.9rem;">Applications Development (2025)</span>
+                    </li>
+                    <li style="border-left: 3px solid #E5E7EB; padding-left: 10px;">
+                        <strong>Diploma in ICT</strong><br>
+                        <span style="color: var(--text-light); font-size: 0.9rem;">Applications Development (2024)</span>
+                    </li>
+                    <li style="border-left: 3px solid #E5E7EB; padding-left: 10px;">
+                        <strong>Higher Certificate in IT</strong><br>
+                        <span style="color: var(--text-light); font-size: 0.9rem;">Information Technology (2020)</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Experience Card -->
+            <div class="skill-card" style="padding: 2.5rem;">
+                <i class="fas fa-briefcase card-icon" style="font-size: 2.2rem; margin-bottom: 1.5rem; color: var(--primary-orange);"></i>
+                <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Professional Experience</h3>
+                <p class="card-desc" style="margin-bottom: 1.5rem;">BIIC / Pillar 5 – Internship Program</p>
+                
+                <div style="border-left: 3px solid var(--primary-orange); padding-left: 10px; margin-bottom: 1rem;">
+                    <strong>Software Development Intern</strong><br>
+                    <span style="color: var(--text-light); font-size: 0.9rem;">Cape Town | July 2024 – Dec 2024</span>
+                </div>
+                
+                <ul style="list-style: none; padding: 0; color: var(--text-light); font-size: 0.95rem; display: flex; flex-direction: column; gap: 0.8rem;">
+                    <li><i class="fas fa-check-circle" style="color: var(--primary-orange); margin-right: 8px;"></i> Built backend services using Java & Spring Boot.</li>
+                    <li><i class="fas fa-check-circle" style="color: var(--primary-orange); margin-right: 8px;"></i> Implemented secure authentication & roles.</li>
+                    <li><i class="fas fa-check-circle" style="color: var(--primary-orange); margin-right: 8px;"></i> Built responsive frontends with React & TypeScript.</li>
+                    <li><i class="fas fa-check-circle" style="color: var(--primary-orange); margin-right: 8px;"></i> Worked with MySQL and Git/GitHub.</li>
+                </ul>
+            </div>
+
         </div>
     </section>
 
