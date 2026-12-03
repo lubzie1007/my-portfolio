@@ -1,0 +1,439 @@
+/* --/* --- Base Styles --- */
+:root {
+    --bg-color: #FAFAFC;
+    --text-dark: #111827;
+    --text-light: #6B7280;
+    --primary-orange: #FF6B35;
+    --primary-orange-hover: #E85A2A;
+    --highlight-bg: #FFE6C7;
+    --card-bg: #FFFFFF;
+    --pill-blue-bg: #E0F2FE;
+    --pill-blue-text: #0284C7;
+    --border-color: #F3F4F6;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* --- Navigation --- */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(250, 250, 252, 0.9);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-left {
+    display: flex;
+    gap: 1rem;
+    font-size: 1.2rem;
+    color: var(--text-light);
+}
+
+.nav-left a:hover {
+    color: var(--primary-orange);
+}
+
+.nav-center {
+    display: flex;
+    gap: 2rem;
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+.nav-center a:hover {
+    color: var(--primary-orange);
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: var(--primary-orange);
+    color: white;
+    padding: 0.6rem 1.5rem;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+    display: inline-block;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-orange-hover);
+    transform: translateY(-2px);
+}
+
+.btn-large {
+    padding: 0.8rem 2rem;
+    font-size: 1.1rem;
+}
+
+/* --- Hero Section --- */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 8rem 2rem 4rem;
+    background: radial-gradient(circle at 50% 30%, #FFE6C7 0%, transparent 40%);
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.profile-img-container {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 1.5rem;
+    border-radius: 50%;
+    border: 3px solid var(--primary-orange);
+    padding: 3px;
+    background: white;
+}
+
+.profile-img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.greeting {
+    font-weight: 600;
+    color: var(--text-light);
+    margin-bottom: 1rem;
+}
+
+.headline {
+    font-size: 3.5rem;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -1px;
+    margin-bottom: 1.5rem;
+}
+
+.highlight {
+    background-color: var(--highlight-bg);
+    padding: 0 0.5rem;
+    border-radius: 8px;
+    display: inline-block;
+}
+
+.subtext {
+    font-size: 1.1rem;
+    color: var(--text-light);
+    max-width: 600px;
+    margin: 0 auto 2rem;
+}
+
+/* --- Sections --- */
+.section-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 5rem 2rem;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.section-header h2 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+}
+
+.section-header p {
+    color: var(--text-light);
+    font-size: 1.1rem;
+}
+
+.text-orange {
+    color: var(--primary-orange);
+}
+
+/* --- Skills Grid (Bento Box Style) --- */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    align-items: start; /* <--- ADD THIS LINE: Prevents cards from stretching weirdly */
+}
+
+.skill-card {
+    background: var(--card-bg);
+    border-radius: 24px;
+    padding: 2.5rem;
+    border: 1px solid var(--border-color);
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    height: 100%; /* <--- ADD THIS LINE: Ensures cards fill their grid space */
+    display: flex; /* <--- ADD THIS LINE */
+    flex-direction: column; /* <--- ADD THIS LINE */
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.large-card {
+    grid-row: span 2;
+}
+
+.card-icon {
+    font-size: 2rem;
+    color: var(--text-dark);
+    margin-bottom: 1.5rem;
+}
+
+.card-subtitle {
+    color: var(--primary-orange);
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.skill-card h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.card-desc {
+    color: var(--text-light);
+    margin-bottom: 2rem;
+}
+
+.tech-icons {
+    display: flex;
+    gap: 1.5rem;
+    font-size: 2.5rem;
+    flex-wrap: wrap;
+}
+
+.watermark-icon {
+    position: absolute;
+    bottom: -20px;
+    right: -20px;
+    font-size: 8rem;
+    color: var(--border-color);
+    opacity: 0.5;
+    z-index: 0;
+}
+
+.skill-card h3, .skill-card p, .skill-card a, .skill-card .card-icon {
+    position: relative;
+    z-index: 1;
+}
+
+.text-link {
+    color: var(--primary-orange);
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.text-link:hover {
+    gap: 0.8rem;
+}
+
+/* --- GitHub Projects Grid --- */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 2rem;
+}
+
+.project-card {
+    background: var(--card-bg);
+    border-radius: 24px;
+    padding: 0 2rem 2rem 2rem; /* Top padding removed for image */
+    border: 1px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+    transition: all 0.3s ease;
+    height: 100%; /* Ensures all cards stretch to the same height */
+    overflow: hidden; /* Keeps the top image inside the rounded corners */
+}
+
+.project-card:hover {
+    box-shadow: 0 15px 30px rgba(0,0,0,0.05);
+    transform: translateY(-5px);
+}
+
+/* Project Images */
+.project-image-container {
+    width: calc(100% + 4rem); /* Stretches to the edges of the padding */
+    margin: 0 -2rem 1.5rem -2rem; /* Pulls it to the top/edges */
+    height: 180px;
+    background-color: #f3f4f6;
+    overflow: hidden;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.project-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    transition: transform 0.4s ease;
+}
+
+.project-card:hover .project-image {
+    transform: scale(1.08);
+}
+
+.project-tags {
+    display: flex;
+    gap: 0.8rem;
+    margin-bottom: 1rem;
+}
+
+.tag-pill {
+    padding: 0.3rem 0.8rem;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.tag-blue {
+    background: var(--pill-blue-bg);
+    color: var(--pill-blue-text);
+}
+
+.project-card h3 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 0.8rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.project-card p {
+    color: var(--text-light);
+    font-size: 0.95rem;
+    margin-bottom: 2rem;
+    flex-grow: 1; /* Pushes the buttons to the bottom so cards align */
+}
+
+.project-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: auto; 
+    flex-wrap: wrap;
+}
+
+.project-btn {
+    background: var(--primary-orange);
+    color: white;
+    padding: 0.6rem 1.2rem;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    border: none;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.3s;
+}
+
+.project-btn:hover {
+    background: var(--primary-orange-hover);
+}
+
+.outline-btn {
+    background: transparent !important;
+    color: var(--primary-orange) !important;
+    border: 1px solid var(--primary-orange) !important;
+}
+
+.outline-btn:hover {
+    background: #FFF3E0 !important;
+}
+
+/* --- Loading Spinner --- */
+.loading-spinner {
+    grid-column: 1 / -1;
+    text-align: center;
+    font-size: 1.2rem;
+    color: var(--text-light);
+    padding: 3rem;
+}
+
+/* --- Footer --- */
+footer {
+    background: white;
+    border-top: 1px solid var(--border-color);
+    text-align: center;
+    padding: 4rem 2rem;
+}
+
+.footer-content h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.footer-content p {
+    color: var(--text-light);
+    margin-bottom: 0.5rem;
+}
+
+.copyright {
+    margin-top: 3rem;
+    font-size: 0.9rem;
+    color: #9CA3AF;
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 768px) {
+    .nav-center, .nav-left {
+        display: none;
+    }
+
+    .headline {
+        font-size: 2.5rem;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .large-card {
+        grid-row: auto;
+    }
+}
